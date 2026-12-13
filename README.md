@@ -6,6 +6,13 @@
 
 A tiny Python program that writes a worn-out wallet's one-line Yelp review of its owner's spending.
 
+The wallet has seen everything: the 2:14 a.m. emergency charger,
+the meditation app subscription nobody opens, and the receipts
+stuffed inside it like evidence. Its verdict is two stars, and
+the joke is that the wallet is not the one with no self-control.
+The program checks the review against the 199-character gate
+before writing it, and the output is deterministic.
+
 ## Run it
 
 ```sh
